@@ -1,0 +1,1 @@
+https://github.com/jdavis/rust-design-patterns/blob/master/patterns/abstract_factory.rs
